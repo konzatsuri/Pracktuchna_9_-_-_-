@@ -1,0 +1,12 @@
+﻿  Определение проектов для восстановления...
+C:\Program Files\dotnet\sdk\10.0.203\NuGet.targets(780,5): error : Не удалось прочитать NuGet.Config из-за несанкционированного доступа. Путь: "C:\Users\Xavier\AppData\Roaming\NuGet\NuGet.Config". [D:\projects\cs\ПРАКТИКА\Pracktuchna_9\Pracktuchna_9_Міщук_Артем_Віталійович\StudentGroupManagement2.csproj]
+C:\Program Files\dotnet\sdk\10.0.203\NuGet.targets(780,5): error :   Access to the path 'C:\Users\Xavier\AppData\Roaming\NuGet\NuGet.Config' is denied. [D:\projects\cs\ПРАКТИКА\Pracktuchna_9\Pracktuchna_9_Міщук_Артем_Віталійович\StudentGroupManagement2.csproj]
+
+Ошибка сборки.
+
+C:\Program Files\dotnet\sdk\10.0.203\NuGet.targets(780,5): error : Не удалось прочитать NuGet.Config из-за несанкционированного доступа. Путь: "C:\Users\Xavier\AppData\Roaming\NuGet\NuGet.Config". [D:\projects\cs\ПРАКТИКА\Pracktuchna_9\Pracktuchna_9_Міщук_Артем_Віталійович\StudentGroupManagement2.csproj]
+C:\Program Files\dotnet\sdk\10.0.203\NuGet.targets(780,5): error :   Access to the path 'C:\Users\Xavier\AppData\Roaming\NuGet\NuGet.Config' is denied. [D:\projects\cs\ПРАКТИКА\Pracktuchna_9\Pracktuchna_9_Міщук_Артем_Віталійович\StudentGroupManagement2.csproj]
+    Предупреждений: 0
+    Ошибок: 1
+
+Прошло времени 00:00:00.61
