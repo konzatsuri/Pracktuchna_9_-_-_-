@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+~$*.docx
+Reports/pr9_rendered/
