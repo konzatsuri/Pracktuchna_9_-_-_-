@@ -18,7 +18,7 @@
 `feature/func-action-integration`, `feature/studentgroup-events`, `feature/menu-delegates`,
 `feature/variant-1`, `refactor/delegates-cleanup`.
 
-Використано Conventional Commits. Кількість комітів у роботі: 22.
+Використано Conventional Commits. Кількість комітів у роботі: 24 (25 разом з початковим `Initial commit`).
 
 Скріншот `git log --oneline --graph --all`:
 

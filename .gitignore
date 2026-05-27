@@ -5,3 +5,4 @@ obj/
 *.tmp
 ~$*.docx
 Reports/pr9_rendered/
+__pycache__/

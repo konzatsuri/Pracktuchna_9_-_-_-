@@ -1,4 +1,6 @@
-﻿* 2cef57e (HEAD -> develop) docs: add report markdown summary
+﻿* 7b9c096 (HEAD -> develop, tag: v9.0) docs: clarify git commit count
+* c4c19e6 docs: update git graph evidence
+* 2cef57e docs: add report markdown summary
 * b6702a9 (refactor/delegates-cleanup) chore: add report generation script
 * 2a93766 docs: add practical work report document
 * a54eb40 docs: add practical work screenshots
