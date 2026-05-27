@@ -1,1 +1,23 @@
-﻿* 67ab164 (HEAD -> main) Initial commit
+﻿* 2cef57e (HEAD -> develop) docs: add report markdown summary
+* b6702a9 (refactor/delegates-cleanup) chore: add report generation script
+* 2a93766 docs: add practical work report document
+* a54eb40 docs: add practical work screenshots
+* 72f4ba5 docs: add practical assignment references
+* ca2be18 (feature/variant-1, feature/events-system, feature/delegates-core) feat(delegates): add delegate event contracts
+* d15d56e feat(domain): add payments vehicles and derived students
+* b711368 feat(ports): add port and matrix modules
+* 7e10d02 feat(shapes): add shape abstractions and implementations
+* 642195d feat(math): add money vector point and grade types
+* bd76981 feat(math): add fraction and complex numbers
+* be1f4f3 feat(text): add text processing utilities
+* b7507d9 feat(files): add file manager module
+* fc41520 feat(files): add storage contracts and exceptions
+* 767723f feat(logging): add advanced logging support
+* b8c7e26 (feature/menu-delegates) feat(menu): add console application menu
+* 1e04ff2 (feature/studentgroup-events, feature/lambda-predicates, feature/func-action-integration) feat(group): add student group aggregate
+* 920914a feat(student): add student entity behavior
+* 9a6f2f6 feat(core): add student record value models
+* defe36d feat(core): add university member base models
+* f19fd5b build: add dotnet project configuration
+* 67fa5ea chore: add repository ignore rules
+* 67ab164 (main) Initial commit
